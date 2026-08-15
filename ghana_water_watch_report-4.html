@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Submit a water-body report to Ghana Water Watch.">
+<title>Report a Concern | Ghana Water Watch</title>
+<style>
+:root{--green:#0b5d3b;--dark:#063d29;--blue:#087ea4;--gold:#f2b544;--bg:#f5fbf8;--ink:#10231b;--muted:#5d7068;--line:#dce9e3;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green)}
+.logo{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,var(--green),var(--blue));color:#fff;font-size:21px}
+.links{display:flex;gap:20px}.links a{font-size:.9rem;font-weight:700;color:#355047}.links a:hover{color:var(--green)}
+.menu{display:none;border:0;background:none;font-size:25px}
+.mobile-nav{display:none}
+.hero{background:linear-gradient(135deg,var(--dark),var(--blue));color:#fff;padding:65px 0}
+.hero h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.05;margin:12px 0}
+.hero p{max-width:720px;color:#e5f6f0;font-size:1.05rem}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:900}
+main{padding:45px 0 75px}.layout{display:grid;grid-template-columns:1.45fr .75fr;gap:25px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 8px 25px rgba(8,70,45,.05)}
+h2{margin-bottom:8px}.intro{color:var(--muted);margin-bottom:24px}
+label{display:block;font-weight:800;font-size:.9rem;margin:18px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #cbdcd5;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:145px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.help{font-size:.78rem;color:var(--muted);margin-top:5px}
+.check{display:flex;gap:9px;align-items:flex-start;margin-top:18px;font-size:.85rem;color:var(--muted)}
+.check input{width:auto;margin-top:5px}
+button.submit{width:100%;border:0;border-radius:10px;background:var(--gold);color:#17351f;padding:14px;font-weight:900;font-size:1rem;margin-top:22px;cursor:pointer}
+button.submit:hover{filter:brightness(.96)}
+.notice{background:#fff8e8;border:1px solid #f0d79b;padding:17px;border-radius:13px;margin-bottom:18px;font-size:.88rem}
+.side h3{margin-bottom:12px}.side ul{list-style:none}.side li{padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}.side li:last-child{border-bottom:0}
+.status{margin-top:20px;padding:17px;border-radius:13px;background:#eaf6f0;color:var(--green);font-size:.87rem}
+.success{display:none;margin-top:18px;padding:15px;border-radius:12px;background:#eaf6f0;border:1px solid #b9dfca;color:var(--green);font-weight:700}
+footer{background:#062b1e;color:#cce1d8;padding:35px 0}.copyright{font-size:.8rem;margin-top:6px}
+@media(max-width:800px){
+.links{display:none}.menu{display:block;color:var(--green)}
+.mobile-nav{position:absolute;top:72px;left:0;right:0;background:#fff;padding:10px 4%;border-bottom:1px solid var(--line);box-shadow:0 12px 25px rgba(0,0,0,.08)}
+.mobile-nav.open{display:block}.mobile-nav a{display:block;padding:12px;border-bottom:1px solid var(--line);font-weight:700}
+.layout,.grid{grid-template-columns:1fr}.hero{padding:55px 0}main{padding-top:30px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container"><nav>
+<a class="brand" href="ghana_water_watch_homepage.html"><span class="logo">💧</span>GHANA WATER WATCH</a>
+<div class="links">
+<a href="ghana_water_watch_homepage.html">Home</a>
+<a href="ghana_water_watch_river_database.html">Water Bodies</a>
+<a href="ghana_water_watch_homepage.html#evidence">Evidence</a>
+<a href="#report">Report</a>
+</div>
+<button class="menu" id="menuButton" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav></div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+<a href="ghana_water_watch_homepage.html">Home</a>
+<a href="ghana_water_watch_river_database.html">Water Bodies</a>
+<a href="ghana_water_watch_homepage.html#evidence">Evidence</a>
+<a href="#report">Report a Concern</a>
+</div>
+
+<section class="hero">
+<div class="container">
+<span class="eyebrow">Ghana Water Watch • Public Report</span>
+<h1>Report a water-body concern.</h1>
+<p>Help document environmental concerns with accurate, dated and traceable information. A submission is a lead for verification — not automatically a confirmed finding.</p>
+</div>
+</section>
+
+<main id="report">
+<div class="container layout">
+
+<section class="panel">
+<h2>Submit a report</h2>
+<p class="intro">Please provide as much factual information as you can. Avoid exaggeration, personal accusations or information you cannot support.</p>
+
+<div class="notice">
+<strong>Privacy & safety:</strong> Do not submit passwords, Ghana Card numbers, private addresses, phone numbers of other people, or other sensitive personal information. Only share information necessary to understand the environmental concern.
+</div>
+
+<form id="reportForm">
+<div class="grid">
+<div>
+<label for="waterbody">Water body *</label>
+<input id="waterbody" required placeholder="e.g. Pra River">
+</div>
+<div>
+<label for="date">Date observed *</label>
+<input id="date" type="date" required>
+</div>
+</div>
+
+<div class="grid">
+<div>
+<label for="community">Community / locality *</label>
+<input id="community" required placeholder="Community name">
+</div>
+<div>
+<label for="district">District / municipality</label>
+<input id="district" placeholder="District or municipality">
+</div>
+</div>
+
+<label for="region">Region</label>
+<select id="region">
+<option value="">Select region</option>
+<option>Ahafo</option><option>Ashanti</option><option>Bono</option><option>Bono East</option>
+<option>Central</option><option>Eastern</option><option>Greater Accra</option><option>North East</option>
+<option>Northern</option><option>Oti</option><option>Savannah</option><option>Upper East</option>
+<option>Upper West</option><option>Volta</option><option>Western</option><option>Western North</option>
+</select>
+
+<label for="category">Type of concern *</label>
+<select id="category" required>
+<option value="">Select a category</option>
+<option>Suspected illegal mining activity</option>
+<option>Visible water pollution / discoloration</option>
+<option>Sedimentation / muddy water</option>
+<option>Waste or dumping</option>
+<option>Vegetation / riverbank damage</option>
+<option>Fish or aquatic-life concern</option>
+<option>Other environmental concern</option>
+</select>
+
+<label for="description">What did you observe? *</label>
+<textarea id="description" required placeholder="Describe only what you personally observed or what your evidence shows. Include useful details such as where, when and what changed."></textarea>
+<p class="help">Do not make accusations about named individuals unless there is strong, documentable evidence and a legitimate public-interest reason.</p>
+
+<label for="evidence">Evidence available</label>
+<select id="evidence">
+<option>None yet</option>
+<option>Photographs</option>
+<option>Video</option>
+<option>Water-quality measurement</option>
+<option>Official document</option>
+<option>Scientific / academic source</option>
+<option>Multiple types of evidence</option>
+</select>
+
+<label for="source">Source / reference</label>
+<input id="source" placeholder="Optional: document title, organisation, public link or how the observation was made">
+<p class="help">For evidence that is publicly available online, provide the source rather than copying large amounts of material.</p>
+
+<label class="check"><input id="truth" type="checkbox" required><span>I confirm that I have provided information honestly to the best of my knowledge and understand that Ghana Water Watch may verify, reject or label this report as unverified.</span></label>
+
+<button class="submit" type="submit">Submit Report for Review</button>
+<div class="success" id="success">Report prepared successfully. This demo page does not send data to a server yet. A real submission system can be connected when the website backend is ready.</div>
+</form>
+</section>
+
+<aside class="panel side">
+<h3>What makes a strong report?</h3>
+<ul>
+<li>📍 Exact or useful location information</li>
+<li>📅 Clear date and time</li>
+<li>📝 Factual description without exaggeration</li>
+<li>📷 Original photographs or video when appropriate</li>
+<li>📊 Measurements or documents where available</li>
+<li>🔗 Traceable sources</li>
+</ul>
+
+<div class="status">
+<strong>Verification status</strong><br><br>
+🟢 Verified — supported by reliable evidence.<br><br>
+🟡 Under review — evidence is being checked.<br><br>
+⚪ Unverified — submitted but not confirmed.
+</div>
+
+<div style="margin-top:20px;color:#5d7068;font-size:.86rem">
+<strong>Remember:</strong> Ghana Water Watch should publish what the evidence supports, not what people simply claim.
+</div>
+</aside>
+
+</div>
+</main>
+
+<footer>
+<div class="container">
+<strong>💧 Ghana Water Watch</strong>
+<p class="copyright">Evidence for our rivers. Information for our people. © 2026 Ghana Water Watch.</p>
+</div>
+</footer>
+
+<script>
+const form=document.getElementById('reportForm');
+const success=document.getElementById('success');
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ success.style.display='block';
+ success.scrollIntoView({behavior:'smooth',block:'center'});
+});
+const btn=document.getElementById('menuButton'),nav=document.getElementById('mobileNav');
+btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.textContent=open?'✕':'☰';btn.setAttribute('aria-expanded',open)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.textContent='☰';btn.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>
